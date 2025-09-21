@@ -1,37 +1,37 @@
-# 智能排班系统
+# 📅 智能排班管理系统
 
-#### 介绍
-python实现自动排班，可网页打开
+一个基于Python和Streamlit的智能排班系统，自动生成公平合理的员工排班表。传统手工排班耗时耗力且难以保证公平性，本项目通过算法自动化解决这一痛点。
 
-#### 软件架构
-软件架构说明
+## ✨ 功能特性
+
+- 🚀 **智能排班算法**：基于约束满足的贪心算法，确保员工工作量均衡
+- 📊 **多格式支持**：自动识别逗号、顿号、空格等6种分隔符
+- 🎯 **公平性保障**：优先选择值班次数最少的员工，减少工作量差异
+- 📱 **Web界面**：基于Streamlit的响应式界面，支持移动端访问
+- 📤 **一键导出**：生成标准化Excel排班表，便于打印和分发
+- 📈 **数据统计**：实时显示值班次数分布和统计信息
+
+## 🏗️ 技术栈
+
+- **前端**: Streamlit, HTML/CSS
+- **后端**: Python 3.8+
+- **数据处理**: Pandas, OpenPyXL
+- **算法**: 约束满足算法、贪心算法
+- **文本处理**: 正则表达式
+
+## 📦 安装部署
+
+### 前提条件
+- Python 3.8 或更高版本
+- pip 包管理器
+
+### 安装依赖：
+pip install -r requirements.txt
 
 
-#### 安装教程
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+### 终端运行代码：
+streamlit run app.py
 
-#### 使用说明
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+## 项目背景
+本项目源于大学勤工俭学当助理时遇到的真实难题，代码量不大但解决了实际问题，排班效率提升几十倍。
